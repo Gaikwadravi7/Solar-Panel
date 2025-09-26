@@ -1,0 +1,64 @@
+.about-page {
+    background-image: url('../../../assets/AboutBackGround.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 65vh;
+    position: relative;
+}
+
+.about-page::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(20, 14, 14, 0.5);
+    z-index: 1;
+}
+
+.aboutText {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    z-index: 2;
+}
+.aboutText h1 {
+    font-weight: bold;
+    font-size:4rem;
+    color: #ffff;
+    margin-bottom: 10px;
+}
+.aboutText p {
+    color: #ffff;
+    font-weight: 600;
+}
+.aboutText p span{
+    color:#86ab43;
+    cursor:pointer;
+}
+.about-icon p {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  @media (max-width: 576px) {
+    .about-page {
+        height: 50vh;
+    }
+    .aboutText {
+        height: 45vh;
+        text-align: center;
+    }
+    .aboutText h1 {
+        font-size: 2rem;
+    }
+    .aboutText p {
+        font-size: 14px;
+    }
+}
+  

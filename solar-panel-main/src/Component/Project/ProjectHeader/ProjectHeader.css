@@ -1,0 +1,48 @@
+.project-page {
+  background-image: url("../../../assets/project-Header-img.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 45vh;
+  position: relative;
+  padding-top: 10px;
+}
+
+.project-page::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(20, 14, 14, 0.5);
+  z-index: 1;
+}
+
+.projectText {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 45vh;
+  z-index: 2;
+}
+.projectText h1 {
+  font-weight: bold;
+  font-size: 4rem;
+  color: #ffff;
+  margin-bottom: 10px;
+}
+.projectText p {
+  color: #ffff;
+  font-weight: 600;
+}
+.projectText p span {
+  color: #86ab43;
+}
+.project-icon p {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}

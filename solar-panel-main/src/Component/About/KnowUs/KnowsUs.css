@@ -1,0 +1,306 @@
+.knowsUs-container{
+    margin-top: 8rem;
+    
+}
+.aboutus-container {
+    
+    position: relative;
+}
+
+.aboutus-pattern {
+    position: absolute;
+    top: -2%;
+    right: -5%;
+    width: 5vw; 
+    height: 30vh;
+    background-image: radial-gradient(rgba(0, 0, 0, 0.2) 1px, transparent 1px);
+    background-size: 10px 10px; 
+    z-index: 3; 
+}
+
+.aboutus-bg {
+    width: 35vw;
+    height: 80vh;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    position: relative;
+    z-index: 1; 
+}
+
+.aboutus-overlay {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    background: white;
+    padding: 10px;
+    width: 22vw;
+    border: 5px solid white;
+    z-index: 2;
+    animation: moveUpDown 8s infinite ease-in-out;
+}
+
+.aboutus-overlay-img {
+    width: 20vw;
+    height: 50vh;
+    border-radius: 10px;
+}
+
+.aboutus-icon {
+    position: absolute;
+    top: -26%;
+    right: -2%;
+    padding: 5px;
+    z-index: 3;
+}
+
+.aboutus-icon-img {
+    width: 13vw;
+}
+.about-right-text{
+    margin-left: 10%;
+    margin-top:4rem;
+}
+.about-right-text{
+    width:40vw;
+}
+
+.container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+
+.about-subheading {
+    color: #6ba539;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+/* Main Heading */
+.about-heading {
+    font-size: 46px;
+    font-weight: bold;
+    color: #16213e;
+    margin: 0 15px 15px 0;
+}
+
+
+.about-description {
+    font-size: 16px;
+    color: #5a5a5a;
+    line-height: 1.6;
+}
+
+
+.about-bullet-list {
+    list-style: none;
+    padding: 0;
+    margin-top:30px;
+}
+
+.about-bullet-item {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    color: #2a2a2a;
+    margin-bottom: 10px;
+    
+}
+
+.about-checkmark {
+    background-color: #001f3f;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    width:25px;
+    height:25px;
+    margin-right: 8px;
+    border-radius: 50%;
+    color:white;
+}
+.about-para{
+    font-size:18px;
+    font-weight:500;
+}
+.about-para:hover{
+    color:#5a9230;
+}
+.about-support{
+    display:flex;
+}
+
+.about-support-content {
+    flex: 1;
+}
+.about-support-title {
+    margin: 15px 0 15px 0;
+    font-size: 20px;
+    font-weight: bold;
+    color: #16213e;
+
+}
+.about-support-text {
+    font-size: 16px;
+    color: #5a5a5a;
+    margin-top: 5px;
+}
+
+.about-support-btn {
+    background-color: #6ba539;
+    color: white;
+    border: none;
+    padding: 22px 55px;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+.about-support-btn:hover {
+    background-color: #5a9230;
+}
+
+.about-certification-box {
+    background: white;
+    padding: 20px;
+    width:15vw;
+    height:35vh;
+    border-radius: 5px;
+    box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    border-top: 5px solid #16213e;
+    margin-right:40px;
+}
+
+.about-certification-icon {
+    color: #6ba539;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.about-certification-text {
+    font-size: 16px;
+    font-weight: bold;
+    color: #16213e;
+}
+@keyframes moveUpDown {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-60px); }
+    100% { transform: translateY(0); }
+}
+
+@media (max-width: 576px) {
+    .knowsUs-container {
+        margin-top:0;
+    }
+    .aboutus-bg {
+        width: 100%;
+        height: 30vh;
+    }
+    .aboutus-overlay {
+        width: 80%;
+        left: 10%;
+        top: 15%;
+        display: none;
+    }
+    .aboutus-overlay-img {
+        width: 100%;
+        height: auto;
+    }
+    .about-right-text{
+        margin-left: 10%;
+        margin-top:0px;
+    }
+    .aboutus-icon-img {
+        width: 20vw;
+    }
+    .about-support-text {
+        font-size: 16px;
+        color: #5a5a5a;
+        margin-top: 5px;
+        text-align: start;
+    }
+    .about-right-text {
+        width: 100%;
+        margin-left: 0;
+        text-align: center;
+    }
+    .about-right-text  .about-description{
+        text-align: start;
+        font-size:18px;
+    }
+    .about-support-title{
+            text-align: start;
+            margin: 0;
+            font-size: 20px;
+           
+    }
+    .aboutus-pattern {
+        position: absolute;
+        top: -2%;
+        right: 3%;
+        width: 5vw; 
+        height: 30vh;
+        background-image: radial-gradient(rgba(0, 0, 0, 0.2) 1px, transparent 1px);
+        background-size: 10px 10px; 
+        z-index: 3; 
+        display:none;
+    }
+    .about-heading {
+        font-size: 28px;
+    }
+    .about-right-text{
+        display:flex;
+        flex-direction:column;
+        justify-content: start;
+        align-content: start;
+    }
+    .about-subheading{
+        text-align:left;
+        font-weight: bold;
+        font-size:25px;
+    }
+    
+    .about-heading{
+        text-align:left;
+        font-size: 30px;
+    }
+    .about-description {
+        font-size: 14px;
+    }
+    .about-bullet-item {
+        font-size: 14px;
+        text-align: start;
+        width:90%;
+        gap:10px;
+    }
+    .about-support {
+        flex-direction: column;
+       
+    }
+    .about-button{
+        display: flex;
+        justify-content:start;
+        align-items: start;
+    }
+    .about-support-btn {
+        width: 60%;
+        padding: 15px 0;
+    }
+    
+    .about-certification-box {
+        width: 50%;
+        height: auto;
+        padding: 15px;
+        margin-top:20px;
+    }
+    .about-certification-box{
+        margin-right:0px;
+    }
+}
+
+
